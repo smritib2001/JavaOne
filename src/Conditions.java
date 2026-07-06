@@ -34,16 +34,14 @@ public class Conditions {
     Find Greatest Among Three Numbers
     Write a Java program that takes three numbers from the user and prints the greatest number.
      */
-
-    int num1;  int num2; int num3;
-
+    /*
+        int num1;  int num2; int num3;
         System.out.print("Enter Number 1:");
         num1=scan.nextInt();
         System.out.print("Enter Number 2:");
         num2=scan.nextInt();
         System.out.print("Enter Number 3:");
         num3=scan.nextInt();
-
 
         if (num1>num2 & num1>num3){
             System.out.println(num1);
@@ -52,7 +50,15 @@ public class Conditions {
         }else{
             System.out.println(num3);
         }
+    */
 
+// data casting = changing one data type to another this is narrowing cation bigger to smaller.
+        double ageExactly=25.6;
+        int ageYears= (int) ageExactly ; // here the new variable is formed and then int parenthesis () tells the
+        //double variable to change into int. so it value is changed into a whole number.
+
+        System.out.println(ageExactly);
+        System.out.println(ageYears);
 
     }
 }
