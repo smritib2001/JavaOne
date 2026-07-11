@@ -2,6 +2,8 @@ import java.util.Scanner;
 
 public class Part1 {
     public static void main(String[]args){
+        Scanner scan=new Scanner(System.in);
+
 /*
 //       int age = 21;
 //       System.out.println(age);   normal variable declaration
@@ -49,8 +51,7 @@ public class Part1 {
 /*
 Write a Java program that takes a number from the user and generates an
 integer between 1 and 7. It displays the weekday name.
- */
-        Scanner scan=new Scanner(System.in);
+
         int day;
         System.out.println("Enter a number 1-7 to know the day: ");
         day=scan.nextInt();
@@ -75,6 +76,44 @@ integer between 1 and 7. It displays the weekday name.
                 System.out.println("Welcome to weekend");
 
         }
+ */
+/*//Write a program that will take in a start number and an end number from a user.
+ //Then, using a while loop show all the values from the start to the end number
+
+
+        System.out.print("Please enter Start Number: ");
+        int  startNumber = scan.nextInt();
+        System.out.print("Please Enter End Number: ");
+        int endNumber = scan.nextInt();
+
+        while(startNumber<=endNumber){
+            System.out.print(startNumber +" ");
+            startNumber++;
+        }
+        System.out.println("Number Series is finished!");
+
+//Write a program that will take in numbers from the user and sum them up.
+// If the value entered by the user is 0 the program loop ends
+// and the average of all the values entered is shown.
+
+        System.out.print("Enter a  value to get the average (Enter 0 to end): ");
+        int input1 = scan.nextInt();
+        double sum= input1;                        // we need to declare values at the start
+        int count=0;
+
+        while(input1!=0){
+          //  Scanner miniInput = new Scanner(System.in);//a new scanner
+            System.out.print("Enter another value (Enter 0 to end): ");
+            input1=scan.nextInt();
+            sum = sum +input1;
+            count++;
+        }
+            double avgInput=sum/(count);// we need to -1 count because it also counts 0 as one of the values if we set count=1;
+            System.out.println("The average is: "+ avgInput);//not finished
+            System.out.println("Done");
+*/
+
+
 
 
 
