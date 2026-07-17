@@ -109,17 +109,28 @@ integer between 1 and 7. It displays the weekday name.
             count++;
         }
             double avgInput=sum/(count);// we need to -1 count because it also counts 0 as one of the values if we set count=1;
-            System.out.println("The average is: "+ avgInput);//not finished
+            System.out.println("The average is: "+ avgInput);
             System.out.println("Done");
+
+
+        int start=10;
+
+        for (int i=start;i>0;i--){
+            System.out.println(i);
+        }
+        System.out.println("Happy new Year");
+
 */
 
-
-
-
-
-
-
-
+        for (int i = 1; i <= 2; i++) {
+           //System.out.println(i);
+            for (int j = 1; j <= 3; j++) {
+                System.out.println(i);
+                // System.out.println(j);
+              // System.out.print(i + "," + j + " ");
+            }
+        }
+//Regarding nested loops, the "inner loop" will be executed one time (the whole loop)for each iteration of the "outer loop".
 
 
 }}

@@ -72,7 +72,7 @@ public class Conditions {
             System.out.println(ii);
             ii++;
         }while (ii<6);
-*/
+
         //game of yatzy
         int dice = 1; // here the dice is set to 1;
         while (dice<=6) { // the while loop check is  dice is less than 6
@@ -84,6 +84,17 @@ public class Conditions {
             dice=dice+1; // this is needed so the code doesn't run in loop and the dice number keeps increasing
         }// dice=dice++; cannot be used as because you're assisgning 1 again to dice by saying dice=
         // you can use dice++; but not dice=dice++;
+*/
+
+        System.out.print("Enter how many times you wan tto loop: ");
+        int max=scan.nextInt();
+
+    for (int i=1;i<=max;i++ ){
+        System.out.print(i);
+    }
 
 
+
+
+scan.close();
     }}
